@@ -1,0 +1,7 @@
+{
+  "icon": "accessories-api:slot/empty_bracelet_slot",
+  "order": 40,
+  "validators": [
+    "accessories-api:tag"
+  ]
+}

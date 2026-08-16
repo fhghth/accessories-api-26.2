@@ -1,0 +1,7 @@
+{
+  "icon": "accessories-api:slot/empty_curio_slot",
+  "order": 50,
+  "validators": [
+    "accessories-api:tag"
+  ]
+}

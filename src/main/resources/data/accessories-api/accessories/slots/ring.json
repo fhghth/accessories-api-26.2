@@ -1,0 +1,8 @@
+{
+  "icon": "accessories-api:slot/empty_ring_slot",
+  "order": 110,
+  "size": 2,
+  "validators": [
+    "accessories-api:tag"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "icon": "accessories-api:slot/empty_charm_slot",
+  "order": 60,
+  "validators": [
+    "accessories-api:tag"
+  ]
+}

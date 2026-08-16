@@ -1,0 +1,13 @@
+package yuboobo.accessories.api.mixin;
+
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.gen.Accessor;
+
+import net.minecraft.world.entity.Entity;
+
+@Mixin(Entity.class)
+public interface AccessorEntity {
+
+	@Accessor("firstTick")
+	boolean getFirstTick();
+}

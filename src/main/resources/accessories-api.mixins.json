@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "yuboobo.accessories.api.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"AccessorEntity",
+		"AccessoriesEntityMixin",
+		"ExperienceOrbMixin",
+		"PlayerListMixin",
+		"ServerPlayerGameModeMixin"
+	],
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
