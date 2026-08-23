@@ -12,6 +12,7 @@ import net.minecraft.world.item.ItemStack;
 
 import yuboobo.accessories.api.AccessoriesConstants;
 import yuboobo.accessories.api.config.AccessoriesClientConfig;
+import yuboobo.accessories.client.CuriosItemTooltip;
 import yuboobo.accessories.client.CuriosKeyMappings;
 import yuboobo.accessories.client.network.CuriosClientPayloadHandler;
 import yuboobo.accessories.client.screen.CuriosScreen;
@@ -28,6 +29,7 @@ public class AccessoriesAPIClient implements ClientModInitializer {
 		AccessoriesConstants.LOGGER.info("Initializing Accessories API client");
 		AccessoriesClientConfig.init();
 		KeyMappingHelper.registerKeyMapping(CuriosKeyMappings.OPEN_CURIOS_INVENTORY);
+		CuriosItemTooltip.register();
 		ClientTickEvents.END_CLIENT_TICK.register(AccessoriesAPIClient::onClientTick);
 		AccessoriesNetworking.registerS2C();
 		CuriosClientPayloadHandler.register();
